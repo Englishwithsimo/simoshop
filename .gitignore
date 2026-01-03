@@ -37,3 +37,6 @@ yarn-error.log*
 dist/
 build/
 
+# Empty/unused directories
+SimoShops/
+
